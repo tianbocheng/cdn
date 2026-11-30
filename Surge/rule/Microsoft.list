@@ -31,3 +31,6 @@ DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,visualstudio.net
 DOMAIN-SUFFIX,windowsupdate.com
+
+# BEGIN AUTO Microsoft
+# END AUTO Microsoft

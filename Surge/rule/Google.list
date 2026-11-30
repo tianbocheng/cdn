@@ -25,3 +25,6 @@ DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,google.co.uk
 DOMAIN-SUFFIX,google.com.hk
 DOMAIN-SUFFIX,google.com.tw
+
+# BEGIN AUTO Google
+# END AUTO Google

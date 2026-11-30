@@ -22,3 +22,6 @@ DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubnext.com
 DOMAIN-SUFFIX,githubpreview.dev
 DOMAIN-SUFFIX,githubstatus.com
+
+# BEGIN AUTO GitHub
+# END AUTO GitHub

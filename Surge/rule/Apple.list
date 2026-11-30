@@ -26,3 +26,6 @@ DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,icloud.de
 DOMAIN-SUFFIX,me.com
+
+# BEGIN AUTO Apple
+# END AUTO Apple

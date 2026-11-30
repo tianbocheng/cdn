@@ -1,0 +1,38 @@
+name: Update Surge subscriptions
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['maintenance/update_subscriptions.py', '.github/workflows/update-subscriptions.yml']
+permissions:
+  contents: write
+concurrency:
+  group: update-surge-subscriptions
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - id: refresh
+        continue-on-error: true
+        run: python3 maintenance/update_subscriptions.py
+      - name: Validate and publish changed subscriptions
+        run: |
+          python3 maintenance/update_subscriptions.py --validate-only
+          git add -- Surge/rule
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update official Surge service endpoints'
+            git push origin HEAD:master
+          fi
+      - name: Report source failure
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1

@@ -58,3 +58,11 @@ FINAL,漏网之鱼
 ```ini
 RULE-SET,https://raw.githubusercontent.com/tianbocheng/cdn/master/Surge/rule/Reject.list,REJECT
 ```
+
+## 自动更新订阅
+
+GitHub Actions 每天北京时间 06:17 从官方来源更新 Telegram 网段、GitHub 网站及 Packages、Google Android、Apple 企业网络、Microsoft 365 全球版和 OpenAI 的服务端点。只有规则变化才提交到 master，订阅地址保持不变。Google、Apple、Microsoft 和 OpenAI 仅自动收录指定服务域名下的端点；现有来源快照检查继续提示其他变化。
+
+每份清单里 BEGIN AUTO 与 END AUTO 之间由脚本管理，手工规则写在区块之外。某个来源失败时，该来源保留上次内容，其他通过校验的更新仍可发布。每轮检查全部清单的语法及重复项，并运行国内 AI 路由检查。金融、自有服务、拦截等人工分类继续由仓库维护。
+
+可在 Actions 中手动运行 Update Surge subscriptions，或在仓库根目录执行 `python3 maintenance/update_subscriptions.py`。

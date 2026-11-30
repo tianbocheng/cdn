@@ -62,3 +62,6 @@ DOMAIN,router.huggingface.co
 # OpenAI：与原订阅核对后的补充
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
+
+# BEGIN AUTO OpenAI
+# END AUTO OpenAI

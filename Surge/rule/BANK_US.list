@@ -1,14 +1,16 @@
-# NAME: HSBC
-# AUTHOR: tianbocheng
+# 自动生成：修改服务规则后运行 python3 maintenance/build_groups.py
 
+# HSBC_US
 DOMAIN-SUFFIX,hsbc.com.us
-DOMAIN-SUFFIX,us.hsbc.com
 DOMAIN-SUFFIX,us.hsbc.com
 DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com
 
+# IBKR
 DOMAIN-SUFFIX,ibkr.com.cn
 DOMAIN-SUFFIX,ibkr.com
 DOMAIN-SUFFIX,ibllc.com
 DOMAIN-SUFFIX,ibllc.com.cn
 DOMAIN-SUFFIX,interactivebrokers.com
+
+# US_Other
 DOMAIN-SUFFIX,go-mpulse.net

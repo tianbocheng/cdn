@@ -28,4 +28,7 @@ DOMAIN-SUFFIX,icloud.de
 DOMAIN-SUFFIX,me.com
 
 # BEGIN AUTO Apple
+DOMAIN,icons.axm-usercontent-apple.com
+DOMAIN,token.safebrowsing.apple
+DOMAIN,upload.appleschoolcontent.com
 # END AUTO Apple

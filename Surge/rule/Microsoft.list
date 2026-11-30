@@ -33,4 +33,14 @@ DOMAIN-SUFFIX,visualstudio.net
 DOMAIN-SUFFIX,windowsupdate.com
 
 # BEGIN AUTO Microsoft
+DOMAIN,c.bing.net
+DOMAIN,c.live.com
+DOMAIN,g.live.com
+DOMAIN,office.live.com
+DOMAIN,signup.live.com
+DOMAIN,storage.live.com
+DOMAIN,tse1.mm.bing.net
+DOMAIN-SUFFIX,appex-rf.msn.com
+DOMAIN-SUFFIX,hip.live.com
+DOMAIN-SUFFIX,onmicrosoft.com
 # END AUTO Microsoft

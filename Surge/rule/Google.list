@@ -27,4 +27,10 @@ DOMAIN-SUFFIX,google.com.hk
 DOMAIN-SUFFIX,google.com.tw
 
 # BEGIN AUTO Google
+DOMAIN,android.com
+DOMAIN,crl.pki.goog
+DOMAIN,ocsp.pki.goog
+DOMAIN,ota-cache1.googlezip.net
+DOMAIN,ota-cache3.googlezip.net
+DOMAIN,ota.googlezip.net
 # END AUTO Google

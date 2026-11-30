@@ -1,5 +1,0 @@
-# 汇丰美国；含原配置的专用 WAF 主机
-# 来源：https://www.us.hsbc.com
-DOMAIN-SUFFIX,hsbc.com.us
-DOMAIN-SUFFIX,us.hsbc.com
-DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com

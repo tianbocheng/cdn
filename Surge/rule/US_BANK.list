@@ -1,0 +1,56 @@
+# 美国金融服务
+
+# 汇丰美国
+DOMAIN-SUFFIX,hsbc.com.us
+DOMAIN-SUFFIX,us.hsbc.com
+DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com
+
+# 华美银行 East West Bank（官网、个人网银及专用企业网银入口）
+DOMAIN-SUFFIX,eastwestbank.com
+DOMAIN,eastwest.bankonline.com
+DOMAIN,depositbridgeplus-eastwestbank.fisglobal.com
+
+# 盈透证券 IBKR
+DOMAIN-SUFFIX,ibkr.com.cn
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibllc.com
+DOMAIN-SUFFIX,ibllc.com.cn
+DOMAIN-SUFFIX,interactivebrokers.com
+
+# 共享服务（沿用原美国分流）
+DOMAIN-SUFFIX,go-mpulse.net
+
+# 美国零售银行、投资账户及转账服务
+
+# 美国银行
+DOMAIN-SUFFIX,bankofamerica.com
+
+# Chase
+DOMAIN-SUFFIX,chase.com
+
+# 富国银行
+DOMAIN-SUFFIX,wellsfargo.com
+DOMAIN,www17.wellsfargomedia.com
+
+# Capital-One
+DOMAIN-SUFFIX,capitalone.com
+
+# U.S.Bank
+DOMAIN-SUFFIX,usbank.com
+
+# 花旗网银
+DOMAIN,online.citi.com
+
+# 嘉信理财（美国个人官网与客户登录）
+DOMAIN,www.schwab.com
+DOMAIN,client.schwab.com
+
+# 富达美国
+DOMAIN-SUFFIX,fidelity.com
+
+# Vanguard美国个人投资者
+DOMAIN,investor.vanguard.com
+
+# Zelle
+DOMAIN-SUFFIX,zelle.com
+DOMAIN-SUFFIX,zellepay.com

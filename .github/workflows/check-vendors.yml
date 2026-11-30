@@ -1,0 +1,17 @@
+name: Check Google, Apple and Microsoft domains
+on:
+  schedule:
+    - cron: '37 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        vendor: [Google, Apple, Microsoft]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 maintenance/vendors/check.py "${{ matrix.vendor }}"

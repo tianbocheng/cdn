@@ -1,0 +1,33 @@
+# Microsoft 账号、Microsoft 365 全球版及常用个人服务
+# https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service
+# GitHub、Copilot 和快速助手等细分规则优先匹配。
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,msauthimages.net
+DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN,account.live.com
+DOMAIN,login.live.com
+
+# Office、Outlook、Teams、OneDrive 与 SharePoint
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,onenote.com
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN,onedrive.live.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,sharepointonline.com
+DOMAIN-SUFFIX,msocdn.com
+
+# Microsoft：与原订阅核对后的补充
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,aka.ms
+DOMAIN-SUFFIX,bing.com
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,visualstudio.net
+DOMAIN-SUFFIX,windowsupdate.com

@@ -1,0 +1,24 @@
+# GitHub 自维护分流规则
+# 参考 https://api.github.com/meta
+
+# 网站、静态资源与短链接
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,git.io
+
+# 容器和软件包
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,github-registry-files.githubusercontent.com
+
+# GitHub：与原订阅核对后的补充
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
+DOMAIN-SUFFIX,github.community
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,githubstatus.com

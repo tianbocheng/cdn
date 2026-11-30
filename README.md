@@ -19,11 +19,42 @@ RULE-SET,https://raw.githubusercontent.com/tianbocheng/cdn/master/Surge/rule/Lan
 
 | 用途 | Surge/rule 内的文件 |
 | --- | --- |
-| Google、Apple | Google.list、Apple.list |
-| AI | Anthropic.list、OpenAI.list、Cursor.list |
-| 香港金融 | Longbridge_HK.list、Tiger_HK.list、Futu_HK.list、HSBC_HK.list |
-| 美国金融 | HSBC_US.list、IBKR.list |
+| Google、Apple、Microsoft | Google.list、Apple.list、Microsoft.list |
+| 国外 AI | US_AI.list |
+| 国内 AI | CN_AI.list |
+| 香港金融及奖赏服务 | HK_BANK.list |
+| 美国金融 | US_BANK.list |
+| 远程控制工具 | Remote-Control.list |
+| 广告、隐私追踪与已知劫持跳转 | Reject.list |
+| 海外社交、视频和直播 | US_CHAT.list |
+| 局域网 | Lan.list |
+| 代码托管、容器及云服务 | GitHub.list、Docker.list、Oracle.list |
 
-AI.list、BANK_HK.list、BANK_US.list 保留原订阅路径。更新单项后运行 `python3 maintenance/build_groups.py` 生成聚合文件，使用 `--check` 核对结果。香港和美国原配置中的其他服务分别保存在 HK_Other.list、US_Other.list。地区名称表示预期出口，同一机构的域名可能供多个地区共用。
+AI 与金融规则直接在对应地区文件中按服务维护。发布后，将旧 AI 聚合和单项订阅替换为以下两条，放在 Google、Microsoft、GitHub、GEOIP 之前：
 
-各服务文件的注释记录域名来源。OpenAI 另有每日官方清单差异检查，其他服务目前按官方资料与实际请求记录人工维护。若为单个机构指定不同出口，把其单项规则放在对应聚合规则之前。
+```ini
+RULE-SET,https://raw.githubusercontent.com/tianbocheng/cdn/master/Surge/rule/US_AI.list,AI
+RULE-SET,https://raw.githubusercontent.com/tianbocheng/cdn/master/Surge/rule/CN_AI.list,DIRECT
+```
+
+OpenAI 的每日官方清单检查继续报告上游差异，需补充的域名写入 US_AI.list。
+
+Google、Apple、Microsoft 各有每日官方端点差异检查，分别监测 Android 企业联网表、Apple 企业网络主机表、Microsoft 365 全球端点。出现变更时查看工作流差异，按用途更新对应规则，再运行 `python3 maintenance/vendors/check.py Google --record` 更新来源快照（厂商名可替换）。US_AI、Remote-Control 等细分规则应排在厂商规则之前。
+
+US_CHAT 合并 Telegram、TikTok 和常用海外社交视频服务。接入时使用「海外社交」策略组，默认美国节点，放在 Google.list 之前以覆盖 YouTube 视频流。Telegram 官方 CIDR 使用 no-resolve，裸 IP 仍可匹配。Lan.list 保留解析后匹配内网地址的行为。
+
+专项规则优先匹配。沿用当前香港出口时，配置末尾为：
+
+```ini
+GEOIP,HK,香港服务
+GEOIP,CN,DIRECT
+FINAL,漏网之鱼
+```
+
+「漏网之鱼」首选「节点选择」。
+
+发布后可在 Surge 的 `[Rule]` 中引用拦截清单。显式放行例外放在这条规则之前，常规服务分流放在其后。
+
+```ini
+RULE-SET,https://raw.githubusercontent.com/tianbocheng/cdn/master/Surge/rule/Reject.list,REJECT
+```

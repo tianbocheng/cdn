@@ -9,3 +9,19 @@ DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,gmail.com
+
+# YouTube 视频、缩略图及短链接
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,ytimg.com
+
+# Android 企业设备联网
+DOMAIN,connectivitycheck.android.com
+
+# Google：与原订阅核对后的补充
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.tw

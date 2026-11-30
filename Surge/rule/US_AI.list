@@ -1,0 +1,64 @@
+# 国外 AI 服务，建议使用 AI 策略组
+
+# Cursor
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+
+# OpenAI
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+
+# Anthropic
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+
+# Google Gemini、AI Studio、NotebookLM
+DOMAIN,gemini.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,notebooklm.google.com
+DOMAIN,notebooklm.cloud.google.com
+
+# Microsoft Copilot 与 GitHub Copilot
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+
+# Perplexity
+DOMAIN-SUFFIX,perplexity.ai
+
+# Grok / xAI
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+
+# Mistral / Le Chat
+DOMAIN-SUFFIX,mistral.ai
+
+# GroqCloud 与 OpenRouter
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,openrouter.ai
+
+# Poe、Midjourney、ElevenLabs、Runway、Suno
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,suno.com
+
+# Hugging Face 推理路由
+DOMAIN,router.huggingface.co
+
+# OpenAI：与原订阅核对后的补充
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud

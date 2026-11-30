@@ -1,0 +1,57 @@
+# Reject：广告拦截、隐私保护与已知劫持跳转
+# 公共来源：AdGuard DNS filter、anti-AD、sve1r/Rules-For-Quantumult-X Hijacking.list
+# https://github.com/AdguardTeam/AdGuardSDNSFilter
+# https://github.com/privacy-protection-tools/anti-AD
+# https://github.com/sve1r/Rules-For-Quantumult-X/blob/develop/Rules/Advertising/Hijacking.list
+
+# 广告投放与竞价
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN,adservice.google.com
+DOMAIN,pagead2.googlesyndication.com
+DOMAIN-SUFFIX,adsrvr.org
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN,rubiconproject.com
+DOMAIN-SUFFIX,casalemedia.com
+DOMAIN-SUFFIX,adform.net
+DOMAIN,adcolony.com
+DOMAIN,unityads.unity3d.com
+DOMAIN,ads.mopub.com
+DOMAIN,ads.yahoo.com
+DOMAIN,ads.linkedin.com
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN,cpro.baidu.com
+DOMAIN,pos.baidu.com
+DOMAIN,adash.m.taobao.com
+DOMAIN,gdt.qq.com
+DOMAIN,e.qq.com
+DOMAIN,ad.xiaomi.com
+DOMAIN,ad.mi.com
+
+# 隐私保护：访问统计、事件采集与广告归因
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN,analytics.google.com
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN,analytics.twitter.com
+DOMAIN,analytics.tiktok.com
+DOMAIN,pixel.facebook.com
+DOMAIN,bat.bing.com
+DOMAIN,hm.baidu.com
+DOMAIN,api.mixpanel.com
+DOMAIN,events.appsflyer.com
+DOMAIN,tracking.miui.com
+DOMAIN,data.mistat.xiaomi.com
+
+# 反劫持：既有运营商跳转名单中仍被过滤源收录的域名
+DOMAIN,17gouwuba.com
+DOMAIN,51chumoping.com
+DOMAIN,51mld.cn
+DOMAIN,58mingri.cn
+DOMAIN,baiwanchuangyi.com
+DOMAIN,gouwubang.com
+DOMAIN,ishop789.com
+DOMAIN,186078.com
+DOMAIN,51mypc.cn
+DOMAIN,58mingtian.cn

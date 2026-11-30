@@ -1,0 +1,15 @@
+# Docker 自维护分流规则
+# 参考 https://docs.docker.com/desktop/setup/allow-list/
+
+# Hub、认证和 Registry
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+
+# 镜像层分发
+DOMAIN,production.cloudflare.docker.com
+DOMAIN,production.cloudfront.docker.com
+DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
+
+# Docker：与原订阅核对后的补充
+DOMAIN-SUFFIX,compose-spec.io
+DOMAIN-SUFFIX,dockerhub.com

@@ -1,0 +1,19 @@
+# Oracle 自维护分流规则
+# 参考 https://docs.oracle.com/en-us/iaas/api/
+
+# Oracle、OCI 与登录
+DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,oraclecloudapps.com
+DOMAIN-SUFFIX,oraclevcn.com
+DOMAIN-SUFFIX,oracleinfinity.io
+
+# 社区与开发者
+DOMAIN-SUFFIX,java.com
+DOMAIN-SUFFIX,dev.java
+
+# Oracle：与原订阅核对后的补充
+DOMAIN-SUFFIX,java.net
+DOMAIN-SUFFIX,oraclefoundation.org
+DOMAIN-SUFFIX,oracleimg.com
+DOMAIN-SUFFIX,sun.com

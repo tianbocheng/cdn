@@ -1,0 +1,116 @@
+# 香港金融及奖赏服务
+
+# 汇丰香港及 Reward+ 官方服务页
+DOMAIN-SUFFIX,hsbc.com.hk
+
+# 长桥香港
+DOMAIN-SUFFIX,lbkrs.com
+DOMAIN-SUFFIX,longbridgeapp.com
+DOMAIN-SUFFIX,lbctrl.com
+DOMAIN-SUFFIX,longbridge.com
+
+# 老虎香港（TigerFintech）
+DOMAIN-SUFFIX,itiger.com
+DOMAIN-SUFFIX,tigerfintech.com
+DOMAIN-SUFFIX,itigergrowtha.com
+DOMAIN-SUFFIX,tigersecurities.com
+DOMAIN-SUFFIX,laohu8.com
+DOMAIN-SUFFIX,skytigris.cn
+DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,ftfast.com
+DOMAIN-SUFFIX,iotaskyt.com
+DOMAIN-SUFFIX,iotaskyty.com
+DOMAIN-SUFFIX,tbdesk.com
+DOMAIN-SUFFIX,tigerbbs.cn
+DOMAIN-SUFFIX,tigerbbs.com
+DOMAIN-SUFFIX,tigerbrokers.net
+DOMAIN-SUFFIX,tigertcp.cn
+DOMAIN-SUFFIX,tigr.link
+DOMAIN-SUFFIX,xiaohu8.com
+DOMAIN-SUFFIX,zhijianfengyi.cn
+DOMAIN-SUFFIX,zhijianfengyi.com
+DOMAIN-SUFFIX,play-analytics.com
+
+# 富途香港
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futuhk.com
+
+# 易赏钱 MoneyBack
+DOMAIN-SUFFIX,moneyback.com.hk
+
+# 其他金融资讯及共享服务（沿用原分流）
+DOMAIN-SUFFIX,etnet.com.hk
+DOMAIN-SUFFIX,online-metrix.net
+
+# 中银香港
+DOMAIN-SUFFIX,bochk.com
+
+# 众安
+DOMAIN-SUFFIX,zaticdn.com
+DOMAIN-SUFFIX,zafinsvc.com
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,zajourney.com
+DOMAIN-SUFFIX,zainvest.group
+
+# TradeUP（沿用原香港分流）
+DOMAIN-SUFFIX,tradeup.com
+
+# 香港银行官网及地区入口，依据香港金管局 IADS 银行网站目录
+# https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/fintech/interbank-account-data-sharing/
+
+# 交通银行香港
+DOMAIN-SUFFIX,hk.bankcomm.com
+
+# 东亚银行
+DOMAIN-SUFFIX,hkbea.com
+
+# 中信银行（国际）
+DOMAIN-SUFFIX,cncbinternational.com
+
+# 建行亚洲
+DOMAIN-SUFFIX,asia.ccb.com
+
+# 创兴银行
+DOMAIN-SUFFIX,chbank.com
+
+# 花旗香港
+DOMAIN-SUFFIX,citibank.com.hk
+
+# 招商永隆
+DOMAIN-SUFFIX,cmbwinglungbank.com
+
+# 大新银行
+DOMAIN-SUFFIX,dahsing.com
+
+# 星展香港
+DOMAIN-SUFFIX,dbs.com.hk
+
+# 富邦香港
+DOMAIN-SUFFIX,fubonbank.com.hk
+
+# 富融银行
+DOMAIN-SUFFIX,fusionbank.com
+
+# 恒生银行
+DOMAIN-SUFFIX,hangseng.com
+
+# 理慧银行
+DOMAIN-SUFFIX,livibank.com
+
+# Mox
+DOMAIN-SUFFIX,mox.com
+
+# 华侨银行香港
+DOMAIN-SUFFIX,ocbc.com.hk
+
+# 大众银行香港
+DOMAIN-SUFFIX,publicbank.com.hk
+
+# 上海商业银行
+DOMAIN-SUFFIX,shacombank.com.hk
+
+# 八达通
+DOMAIN-SUFFIX,octopus.com.hk
+
+# AlipayHK
+DOMAIN-SUFFIX,alipayhk.com

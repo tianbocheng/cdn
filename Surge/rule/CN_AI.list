@@ -1,0 +1,50 @@
+# 国内 AI 服务；主配置通过 RULE-SET 选择 DIRECT
+
+# DeepSeek：官网、对话、开发者平台及 API
+# https://api-docs.deepseek.com/
+DOMAIN-SUFFIX,deepseek.com
+
+# 豆包、火山方舟国内 API
+DOMAIN-SUFFIX,doubao.com
+DOMAIN,ark.cn-beijing.volces.com
+
+# 千问、通义和阿里云百炼国内 API
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN,tongyi.aliyun.com
+DOMAIN,dashscope.aliyuncs.com
+
+# Kimi 网页、Kimi Code 及 Moonshot 国内开放平台
+# https://platform.moonshot.cn/
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+
+# 智谱 GLM：公司官网、清言、国内开放平台及 Coding API
+# https://docs.bigmodel.cn/
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,bigmodel.cn
+
+# 腾讯元宝、混元
+DOMAIN,yuanbao.tencent.com
+DOMAIN,hunyuan.tencent.com
+DOMAIN,api.hunyuan.cloud.tencent.com
+DOMAIN,hunyuan.tencentcloudapi.com
+
+# 百度文心、千帆
+DOMAIN,yiyan.baidu.com
+DOMAIN,wenxin.baidu.com
+DOMAIN,qianfan.baidubce.com
+
+# 讯飞星火
+DOMAIN,xinghuo.xfyun.cn
+DOMAIN,spark-api.xf-yun.com
+DOMAIN,spark-api-open.xf-yun.com
+
+# 硅基流动国内平台
+DOMAIN-SUFFIX,siliconflow.cn
+
+# MiniMax 国内 API、阶跃星辰、秘塔 AI 搜索、TRAE 国内版
+DOMAIN,api.minimaxi.com
+DOMAIN-SUFFIX,stepfun.com
+DOMAIN,metaso.cn
+DOMAIN-SUFFIX,trae.cn

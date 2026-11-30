@@ -10,3 +10,19 @@ DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apzones.com
+
+# 地图、媒体、通用链接和系统下载
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN,itunes.com
+DOMAIN,app-site-association.networking.apple
+DOMAIN,appldnld.apple.com.edgesuite.net
+
+# iCloud 专用代理的合作方入口
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+
+# Apple_All：与原订阅核对后的补充
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,mac.com
+DOMAIN-SUFFIX,icloud.de
+DOMAIN-SUFFIX,me.com

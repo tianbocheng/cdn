@@ -1,13 +1,17 @@
 # NAME: Qingyun
 # AUTHOR: tianbocheng
-# REPO: https://github.com/tianbocheng/cdn
-# UPDATED: 2024-05-15 02:15:45
-# HOST: 0
-# HOST-KEYWORD: 0
-# HOST-SUFFIX: 0
-# TOTAL: 2
+# UPDATED: 2026-11-30
 
-# 青云中国大陆公有云
-IP-ASN,59078,青云线路
-# 青云香港及部分海外资源
-IP-ASN,134366,青云线路
+# 青云官网、控制台、开发文档和公有云 API
+# https://www.qingcloud.com/documentation
+DOMAIN-SUFFIX,qingcloud.com
+
+# QingStor 对象存储：公共端点、区域端点及桶子域名
+# https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/
+DOMAIN-SUFFIX,qsstor.com
+# 兼容已有 QingStor 桶地址，如 pek3a.qingstor.com
+DOMAIN-SUFFIX,qingstor.com
+
+# 原有网络匹配，出口由主配置的 RULE-SET 指定
+IP-ASN,59078
+IP-ASN,134366

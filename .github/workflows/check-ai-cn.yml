@@ -1,0 +1,15 @@
+name: Check Chinese AI routing
+on:
+  push:
+    paths: ['Surge/rule/*_AI.list', 'maintenance/ai_cn/**', '.github/workflows/check-ai-cn.yml']
+  pull_request:
+    paths: ['Surge/rule/*_AI.list', 'maintenance/ai_cn/**', '.github/workflows/check-ai-cn.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 maintenance/ai_cn/check.py

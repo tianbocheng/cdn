@@ -1,0 +1,50 @@
+# 远程控制工具；出口由主配置中的 RULE-SET 指定。
+# 向日葵 / Oray（保留旧订阅的 oray 关键词匹配）
+DOMAIN-SUFFIX,oray.net
+DOMAIN-SUFFIX,oray.com
+DOMAIN-SUFFIX,sunlogin.net
+DOMAIN-KEYWORD,oray
+
+# ToDesk
+# https://www.todesk.com/helpcenter/solo-63.html
+DOMAIN-SUFFIX,todesk.com
+
+# AnyDesk
+# https://support.anydesk.com/docs/zh-cn/firewall
+DOMAIN-SUFFIX,net.anydesk.com
+
+# TeamViewer
+# https://www.teamviewer.com/cn/global/support/knowledge-base/teamviewer-remote/troubleshooting/ports-used-by-teamviewer/
+DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,teamviewer.cn
+
+# RustDesk 公共基础设施
+# https://github.com/rustdesk/uptime
+DOMAIN-SUFFIX,rustdesk.com
+
+# Splashtop 会话、中继和更新
+# https://support-splashtopbusiness.splashtop.com/hc/en-us/articles/115001811966
+DOMAIN-SUFFIX,api.splashtop.com
+DOMAIN-SUFFIX,relay.splashtop.com
+DOMAIN-SUFFIX,api.splashtop.cn
+DOMAIN-SUFFIX,relay.splashtop.cn
+DOMAIN-SUFFIX,api.splashtop.eu
+DOMAIN-SUFFIX,api.splashtop.nr
+DOMAIN,update.splashtop.com
+DOMAIN,update-g3.splashtop.com
+
+# Chrome 远程桌面
+# https://support.google.com/chrome/a/answer/16364503
+DOMAIN,remotedesktop.google.com
+DOMAIN,remotedesktop-pa.googleapis.com
+DOMAIN,instantmessaging-pa.googleapis.com
+
+# Microsoft 快速助手
+# https://learn.microsoft.com/windows/client-management/quick-assist
+DOMAIN,remoteassistance.support.services.microsoft.com
+DOMAIN,remoteassistanceprodacs.communication.azure.com
+
+# Parsec 服务与客户端更新
+# https://support.parsec.app/hc/en-us/articles/32381460716180
+DOMAIN-SUFFIX,parsec.app
+DOMAIN,builds.parsecgaming.com

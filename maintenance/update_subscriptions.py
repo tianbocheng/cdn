@@ -3,6 +3,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from ipaddress import ip_network
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -38,7 +39,11 @@ def rules_from_source(source):
             raise ValueError("Unexpected Telegram network list")
         return {f"IP-CIDR{'6' if n.version == 6 else ''},{n},no-resolve" for n in nets}
     if source == "GitHub":
-        data = json.loads(download("https://api.github.com/meta"))["domains"]
+        if os.environ.get("GH_TOKEN"):
+            body = subprocess.check_output(["gh", "api", "meta"], text=True, timeout=60)
+        else:
+            body = download("https://api.github.com/meta")
+        data = json.loads(body)["domains"]
         if "*.github.com" not in data["website"] or not data["packages"]:
             raise ValueError("Unexpected GitHub domains")
         # Website section is GitHub's own namespace; only exact package storage hosts on shared clouds.

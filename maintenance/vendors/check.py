@@ -46,9 +46,12 @@ def fetch(vendor):
     url = URLS[vendor]
     if vendor == "Microsoft":
         url += f"?ClientRequestId={uuid4()}"
+    retry = ["--retry", "2"]
+    if vendor == "Apple":
+        retry = ["--retry", "3", "--retry-delay", "25", "--retry-max-time", "150"]
     body = subprocess.check_output([
         "curl", "--fail", "--silent", "--show-error", "--location",
-        "--max-time", "45", "--retry", "2", url,
+        "--max-time", "45", *retry, url,
     ], text=True)
     if vendor == "Microsoft":
         hosts = {h.lower() for row in json.loads(body) for h in row.get("urls", [])}
